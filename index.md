@@ -18,7 +18,7 @@ Before coming to CMU, I received my bachelors in computer engineering from the U
 
 <div class="call_box">
     <div class="call_text">
-        I am looking to recruit research assistants starting from Spring 2027 and PhD students starting from Fall 2027!
+        I am looking to recruit research assistants starting from Spring 2027 and PhD students starting from Fall 2027! If you are interested in working in my group, I recommend applying to the Digital Media (DM) PhD program at Georgia Tech.
     </div>
 </div>
 
